@@ -1,0 +1,1 @@
+/home/wagn/checkout/selbstlernen/colcon_ws/build/rmp_vacuum_launch/ament_cmake_core/rmp_vacuum_launchConfig-version.cmake

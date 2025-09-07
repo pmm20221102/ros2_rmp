@@ -1,0 +1,213 @@
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kbool SimpleMotion::[01;32m[KcartesianPathFromTo[m[K(const geometry_msgs::msg::Pose&, const geometry_msgs::msg::Pose&)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:279:52:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble moveit::planning_interface::MoveGroupInterface::[01;32m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose_<std::allocator<void> > >&, double, double, moveit_msgs::msg::RobotTrajectory&, bool, moveit_msgs::msg::MoveItErrorCodes*)[m[K’ is deprecated: Drop jump_threshold [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+  279 |         [01;35m[Kmove_group_interface_->computeCartesianPath(waypoints, eef_step, jump_threshold, cartesian_plan.trajectory)[m[K;
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:27[m[K:
+[01m[K/opt/ros/jazzy/include/moveit_ros_planning_interface/moveit/move_group_interface/move_group_interface.hpp:765:3:[m[K [01;36m[Knote: [m[Kdeclared here
+  765 |   [01;36m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose>& waypoints, double eef_step,
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kbool SimpleMotion::[01;32m[KcartesianPathTo[m[K(const geometry_msgs::msg::Pose&)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:320:52:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble moveit::planning_interface::MoveGroupInterface::[01;32m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose_<std::allocator<void> > >&, double, double, moveit_msgs::msg::RobotTrajectory&, bool, moveit_msgs::msg::MoveItErrorCodes*)[m[K’ is deprecated: Drop jump_threshold [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+  320 |         [01;35m[Kmove_group_interface_->computeCartesianPath(waypoints, eef_step, jump_threshold, cartesian_plan.trajectory)[m[K;
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/moveit_ros_planning_interface/moveit/move_group_interface/move_group_interface.hpp:765:3:[m[K [01;36m[Knote: [m[Kdeclared here
+  765 |   [01;36m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose>& waypoints, double eef_step,
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_pose[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromPose_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:480:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  480 | handle_goal_pose_pose(      [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromPose::Goal>         goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:480:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  480 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromPose::Goal>         goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_dir[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromDirection_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:484:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  484 | handle_goal_pose_dir(       [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromDirection::Goal>    goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:484:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  484 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromDirection::Goal>    goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_axis[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromAxis_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:488:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  488 | handle_goal_pose_axis(      [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromAxis::Goal>         goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:488:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  488 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromAxis::Goal>         goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_frame[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromFrame_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:492:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  492 | handle_goal_pose_frame(     [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromFrame::Goal>        goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:492:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  492 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromFrame::Goal>        goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_pose[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromPose_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:496:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  496 | handle_goal_frame_pose(     [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromPose::Goal>        goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:496:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  496 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromPose::Goal>        goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_dir[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromDirection_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:500:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  500 | handle_goal_frame_dir(      [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromDirection::Goal>   goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:500:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  500 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromDirection::Goal>   goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_axis[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromAxis_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:504:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  504 | handle_goal_frame_axis(     [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromAxis::Goal>        goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:504:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  504 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromAxis::Goal>        goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_frame[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromFrame_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:508:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  508 | handle_goal_frame_frame(    [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromFrame::Goal>       goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:508:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  508 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromFrame::Goal>       goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_straight_frame[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::MoveStraightToFrame_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:512:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  512 | handle_goal_straight_frame( [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::MoveStraightToFrame::Goal>          goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:512:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  512 | [01;35m[Kle_moveit_motion::action::MoveStraightToFrame::Goal>          goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_straight_pose[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::MoveStraightToPose_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:516:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  516 | handle_goal_straight_pose(  [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::MoveStraightToPose::Goal>           goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:516:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  516 | [01;35m[Kle_moveit_motion::action::MoveStraightToPose::Goal>           goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_joint_angle[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::MoveToJointAngles_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:520:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  520 | e handle_goal_joint_angle(  [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::MoveToJointAngles::Goal>                   goal)   {
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:520:196:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  520 | [01;35m[Kit_motion::action::MoveToJointAngles::Goal>                   goal[m[K)   {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromPose> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:527:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  527 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromPose>>        goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromDirection> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:531:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  531 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromDirection>>   goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromAxis> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:535:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  535 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromAxis>>        goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromFrame> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:539:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  539 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromFrame>>       goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromPose> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:543:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  543 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromPose>>       goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromDirection> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:547:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  547 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromDirection>>  goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromAxis> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:551:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  551 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromAxis>>       goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromFrame> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:555:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  555 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromFrame>>      goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_straight_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToFrame> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:559:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  559 | [01;35m[Ksimple_moveit_motion::action::MoveStraightToFrame>>         goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_straight_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToPose> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:563:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  563 | [01;35m[Ksimple_moveit_motion::action::MoveStraightToPose>>          goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_joint_angles[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveToJointAngles> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:567:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  567 | [01;35m[Ksimple_moveit_motion::action::MoveToJointAngles>>           goal_handle[m[K) {
+      | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromPose> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:579:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  579 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromDirection> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:589:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  589 |         auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |                [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromAxis> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:606:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  606 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromFrame> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:624:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  624 |         auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |                [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromPose> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:635:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  635 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromDirection> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:646:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  646 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromAxis> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:664:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  664 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromFrame> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:682:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  682 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_straight_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToFrame> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:694:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  694 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_straight_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToPose> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:706:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  706 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_joint_angles[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveToJointAngles> >)[m[K’:
+[01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:718:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  718 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+      |              [01;35m[K^~~~~~~~[m[K

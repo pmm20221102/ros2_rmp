@@ -1,0 +1,733 @@
+[0.034s] Invoking command in '/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wagn/checkout/topic/colcon_ws/install/status_publisher:/home/wagn/checkout/topic/colcon_ws/install/demo_python_service:/home/wagn/checkout/topic/colcon_ws/install/demo_python_topic:/home/wagn/checkout/Robot_Präsentation/colcon_ws/install/demo_robot_stop:/home/wagn/ros2_workspace/install/rox_navigation:/home/wagn/dev_ws/install/learning_urdf:/home/wagn/dev_ws/install/learning_topic:/home/wagn/dev_ws/install/learning_tf:/home/wagn/dev_ws/install/learning_service:/home/wagn/dev_ws/install/learning_qos:/home/wagn/dev_ws/install/learning_pkg_python:/home/wagn/dev_ws/install/learning_parameter:/home/wagn/dev_ws/install/learning_node:/home/wagn/dev_ws/install/learning_launch:/home/wagn/dev_ws/install/learning_action:/home/wagn/dev_ws/install/learning_gazebo_harmonic:/home/wagn/dev_ws/install/learning_gazebo:/home/wagn/dev_ws/install/learning_cv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com ROB_FOLDERS_EMPTY_PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion -DCMAKE_EXPORT_COMPILE_COMMANDS=1 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion
+[0.158s] -- The C compiler identification is GNU 13.3.0
+[0.271s] -- The CXX compiler identification is GNU 13.3.0
+[0.308s] -- Detecting C compiler ABI info
+[0.509s] -- Detecting C compiler ABI info - done
+[0.522s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.524s] -- Detecting C compile features
+[0.525s] -- Detecting C compile features - done
+[0.545s] -- Detecting CXX compiler ABI info
+[0.752s] -- Detecting CXX compiler ABI info - done
+[0.766s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.766s] -- Detecting CXX compile features
+[0.766s] -- Detecting CXX compile features - done
+[0.778s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.160s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.280s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.529s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.620s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.022s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.338s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.418s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.827s] -- Found moveit_ros_planning_interface: 2.12.3 (/opt/ros/jazzy/share/moveit_ros_planning_interface/cmake)
+[3.778s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: date_time filesystem program_options system thread 
+[5.466s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[6.173s] -- Found parameter_traits: 0.5.0 (/opt/ros/jazzy/share/parameter_traits/cmake)
+[6.357s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[6.383s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[6.494s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[6.803s] -- Found rclcpp_lifecycle: 28.1.10 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[7.112s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem 
+[7.646s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[7.646s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[7.952s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[9.325s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread chrono 
+[9.702s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: thread system filesystem regex date_time program_options 
+[10.373s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread 
+[13.187s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[15.090s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[17.586s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[17.603s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[18.179s] -- Found PythonExtra: /usr/bin/python3  
+[20.332s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[20.690s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[20.997s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[20.997s] -- Configured cppcheck include dirs: 
+[20.997s] -- Configured cppcheck exclude dirs and/or files: 
+[21.005s] -- Added test 'flake8' to check Python code syntax and style conventions
+[21.005s] -- Configured 'flake8' exclude dirs and/or files: 
+[21.009s] -- Added test 'lint_cmake' to check CMake code style
+[21.013s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[21.017s] -- Added test 'uncrustify' to check C / C++ code style
+[21.020s] -- Configured uncrustify additional arguments: 
+[21.021s] -- Added test 'xmllint' to check XML markup files
+[21.043s] -- Configuring done (21.0s)
+[21.297s] -- Generating done (0.2s)
+[21.322s] -- Build files have been written to: /home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion
+[21.390s] Invoked command in '/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wagn/checkout/topic/colcon_ws/install/status_publisher:/home/wagn/checkout/topic/colcon_ws/install/demo_python_service:/home/wagn/checkout/topic/colcon_ws/install/demo_python_topic:/home/wagn/checkout/Robot_Präsentation/colcon_ws/install/demo_robot_stop:/home/wagn/ros2_workspace/install/rox_navigation:/home/wagn/dev_ws/install/learning_urdf:/home/wagn/dev_ws/install/learning_topic:/home/wagn/dev_ws/install/learning_tf:/home/wagn/dev_ws/install/learning_service:/home/wagn/dev_ws/install/learning_qos:/home/wagn/dev_ws/install/learning_pkg_python:/home/wagn/dev_ws/install/learning_parameter:/home/wagn/dev_ws/install/learning_node:/home/wagn/dev_ws/install/learning_launch:/home/wagn/dev_ws/install/learning_action:/home/wagn/dev_ws/install/learning_gazebo_harmonic:/home/wagn/dev_ws/install/learning_gazebo:/home/wagn/dev_ws/install/learning_cv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com ROB_FOLDERS_EMPTY_PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion -DCMAKE_EXPORT_COMPILE_COMMANDS=1 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion
+[21.390s] Invoking command in '/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wagn/checkout/topic/colcon_ws/install/status_publisher:/home/wagn/checkout/topic/colcon_ws/install/demo_python_service:/home/wagn/checkout/topic/colcon_ws/install/demo_python_topic:/home/wagn/checkout/Robot_Präsentation/colcon_ws/install/demo_robot_stop:/home/wagn/ros2_workspace/install/rox_navigation:/home/wagn/dev_ws/install/learning_urdf:/home/wagn/dev_ws/install/learning_topic:/home/wagn/dev_ws/install/learning_tf:/home/wagn/dev_ws/install/learning_service:/home/wagn/dev_ws/install/learning_qos:/home/wagn/dev_ws/install/learning_pkg_python:/home/wagn/dev_ws/install/learning_parameter:/home/wagn/dev_ws/install/learning_node:/home/wagn/dev_ws/install/learning_launch:/home/wagn/dev_ws/install/learning_action:/home/wagn/dev_ws/install/learning_gazebo_harmonic:/home/wagn/dev_ws/install/learning_gazebo:/home/wagn/dev_ws/install/learning_cv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com ROB_FOLDERS_EMPTY_PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion -- -j2 -l2
+[21.706s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[21.766s] [  1%] Built target ament_cmake_python_symlink_simple_moveit_motion
+[23.222s] running egg_info
+[23.226s] creating simple_moveit_motion.egg-info
+[23.317s] writing simple_moveit_motion.egg-info/PKG-INFO
+[23.320s] writing dependency_links to simple_moveit_motion.egg-info/dependency_links.txt
+[23.323s] writing top-level names to simple_moveit_motion.egg-info/top_level.txt
+[23.323s] writing manifest file 'simple_moveit_motion.egg-info/SOURCES.txt'
+[23.563s] reading manifest file 'simple_moveit_motion.egg-info/SOURCES.txt'
+[23.564s] writing manifest file 'simple_moveit_motion.egg-info/SOURCES.txt'
+[23.675s] [  1%] Built target simple_moveit_motion__rosidl_generator_type_description
+[23.753s] [  1%] Built target ament_cmake_python_build_simple_moveit_motion_egg
+[23.817s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[23.848s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[29.263s] [  3%] Built target simple_moveit_motion__cpp
+[29.687s] [  4%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_pose__description.c.o[0m
+[29.688s] [  5%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_pose__functions.c.o[0m
+[29.911s] [  5%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_pose__type_support.c.o[0m
+[29.988s] [  6%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_direction__description.c.o[0m
+[30.011s] [  7%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_direction__functions.c.o[0m
+[30.142s] [  8%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_direction__type_support.c.o[0m
+[30.227s] [  8%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_axis__description.c.o[0m
+[30.295s] [  9%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_axis__functions.c.o[0m
+[30.395s] [ 10%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_axis__type_support.c.o[0m
+[30.486s] [ 11%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_frame__description.c.o[0m
+[30.549s] [ 11%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_frame__functions.c.o[0m
+[30.654s] [ 12%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_pose_from_frame__type_support.c.o[0m
+[30.754s] [ 13%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_pose__description.c.o[0m
+[30.812s] [ 13%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_pose__functions.c.o[0m
+[30.919s] [ 14%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_pose__type_support.c.o[0m
+[31.021s] [ 15%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_direction__description.c.o[0m
+[31.062s] [ 16%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_direction__functions.c.o[0m
+[31.175s] [ 16%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_direction__type_support.c.o[0m
+[31.257s] [ 17%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_axis__description.c.o[0m
+[31.293s] [ 18%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_axis__functions.c.o[0m
+[31.426s] [ 19%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_axis__type_support.c.o[0m
+[31.530s] [ 19%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_frame__description.c.o[0m
+[31.547s] [ 20%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_frame__functions.c.o[0m
+[31.662s] [ 21%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/approach_frame_from_frame__type_support.c.o[0m
+[31.750s] [ 22%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_straight_to_frame__description.c.o[0m
+[31.805s] [ 22%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_straight_to_frame__functions.c.o[0m
+[31.879s] [ 23%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_straight_to_frame__type_support.c.o[0m
+[31.972s] [ 24%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_straight_to_pose__description.c.o[0m
+[32.056s] [ 25%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_straight_to_pose__functions.c.o[0m
+[32.147s] [ 25%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_straight_to_pose__type_support.c.o[0m
+[32.228s] [ 26%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_to_joint_angles__description.c.o[0m
+[32.309s] [ 27%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_to_joint_angles__functions.c.o[0m
+[32.390s] [ 27%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_c.dir/rosidl_generator_c/simple_moveit_motion/action/detail/move_to_joint_angles__type_support.c.o[0m
+[32.558s] [ 28%] [32m[1mLinking C shared library libsimple_moveit_motion__rosidl_generator_c.so[0m
+[32.670s] [ 28%] Built target simple_moveit_motion__rosidl_generator_c
+[32.701s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[32.712s] [ 30%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[34.466s] [ 31%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_pose_from_pose__type_support.cpp.o[0m
+[35.580s] [ 32%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_pose_from_direction__type_support.cpp.o[0m
+[36.574s] [ 32%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_pose_from_axis__type_support.cpp.o[0m
+[37.574s] [ 33%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_pose_from_frame__type_support.cpp.o[0m
+[38.019s] [ 33%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_pose_from_pose__type_support_c.cpp.o[0m
+[38.583s] [ 34%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_frame_from_pose__type_support.cpp.o[0m
+[38.927s] [ 35%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_pose_from_direction__type_support_c.cpp.o[0m
+[39.640s] [ 35%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_frame_from_direction__type_support.cpp.o[0m
+[39.772s] [ 36%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_pose_from_axis__type_support_c.cpp.o[0m
+[40.734s] [ 37%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_frame_from_axis__type_support.cpp.o[0m
+[40.752s] [ 38%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_pose_from_frame__type_support_c.cpp.o[0m
+[41.723s] [ 38%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_frame_from_pose__type_support_c.cpp.o[0m
+[41.769s] [ 39%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/approach_frame_from_frame__type_support.cpp.o[0m
+[42.766s] [ 40%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_frame_from_direction__type_support_c.cpp.o[0m
+[43.018s] [ 41%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/move_straight_to_frame__type_support.cpp.o[0m
+[43.655s] [ 42%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_frame_from_axis__type_support_c.cpp.o[0m
+[44.103s] [ 42%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/move_straight_to_pose__type_support.cpp.o[0m
+[44.597s] [ 42%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/approach_frame_from_frame__type_support_c.cpp.o[0m
+[45.130s] [ 43%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_moveit_motion/action/move_to_joint_angles__type_support.cpp.o[0m
+[45.478s] [ 44%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/move_straight_to_frame__type_support_c.cpp.o[0m
+[46.216s] [ 45%] [32m[1mLinking CXX shared library libsimple_moveit_motion__rosidl_typesupport_cpp.so[0m
+[46.342s] [ 46%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/move_straight_to_pose__type_support_c.cpp.o[0m
+[46.437s] [ 46%] Built target simple_moveit_motion__rosidl_typesupport_cpp
+[46.466s] [ 47%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[47.188s] [ 48%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_moveit_motion/action/detail/move_to_joint_angles__type_support_c.cpp.o[0m
+[48.097s] [ 48%] [32m[1mLinking CXX shared library libsimple_moveit_motion__rosidl_typesupport_fastrtps_c.so[0m
+[48.306s] [ 48%] Built target simple_moveit_motion__rosidl_typesupport_fastrtps_c
+[48.342s] [ 48%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[49.391s] [ 48%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_pose_from_pose__type_support.c.o[0m
+[49.539s] [ 49%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_pose_from_direction__type_support.c.o[0m
+[49.664s] [ 50%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_pose_from_axis__type_support.c.o[0m
+[49.784s] [ 51%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_pose_from_frame__type_support.c.o[0m
+[49.903s] [ 51%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_frame_from_pose__type_support.c.o[0m
+[50.029s] [ 52%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_frame_from_direction__type_support.c.o[0m
+[50.040s] [ 53%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_pose_from_pose__type_support.cpp.o[0m
+[50.161s] [ 54%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_pose_from_direction__type_support.cpp.o[0m
+[50.180s] [ 55%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_frame_from_axis__type_support.c.o[0m
+[50.267s] [ 56%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_pose_from_axis__type_support.cpp.o[0m
+[50.312s] [ 57%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/approach_frame_from_frame__type_support.c.o[0m
+[50.378s] [ 57%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_pose_from_frame__type_support.cpp.o[0m
+[50.412s] [ 57%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/move_straight_to_frame__type_support.c.o[0m
+[50.497s] [ 58%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_frame_from_pose__type_support.cpp.o[0m
+[50.536s] [ 59%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/move_straight_to_pose__type_support.c.o[0m
+[50.612s] [ 60%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_frame_from_direction__type_support.cpp.o[0m
+[50.655s] [ 61%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_moveit_motion/action/detail/move_to_joint_angles__type_support.c.o[0m
+[50.720s] [ 62%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_frame_from_axis__type_support.cpp.o[0m
+[50.797s] [ 63%] [32m[1mLinking C shared library libsimple_moveit_motion__rosidl_typesupport_introspection_c.so[0m
+[50.822s] [ 63%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/approach_frame_from_frame__type_support.cpp.o[0m
+[50.887s] [ 63%] Built target simple_moveit_motion__rosidl_typesupport_introspection_c
+[50.939s] [ 64%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/move_straight_to_frame__type_support.cpp.o[0m
+[51.046s] [ 65%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/move_straight_to_pose__type_support.cpp.o[0m
+[51.164s] [ 66%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_moveit_motion/action/move_to_joint_angles__type_support.cpp.o[0m
+[51.269s] [ 66%] [32m[1mLinking CXX shared library libsimple_moveit_motion__rosidl_typesupport_c.so[0m
+[51.370s] [ 66%] Built target simple_moveit_motion__rosidl_typesupport_c
+[51.399s] [ 67%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[55.761s] [ 68%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_pose_from_pose__type_support.cpp.o[0m
+[57.177s] [ 69%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_pose_from_direction__type_support.cpp.o[0m
+[58.480s] [ 69%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_pose_from_axis__type_support.cpp.o[0m
+[58.772s] [ 69%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[59.909s] [ 70%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_pose_from_frame__type_support.cpp.o[0m
+[61.432s] [ 71%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_frame_from_pose__type_support.cpp.o[0m
+[61.551s] [ 72%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_pose_from_pose__type_support.cpp.o[0m
+[62.708s] [ 73%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_pose_from_direction__type_support.cpp.o[0m
+[62.867s] [ 74%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_frame_from_direction__type_support.cpp.o[0m
+[64.461s] [ 74%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_pose_from_axis__type_support.cpp.o[0m
+[65.042s] [ 74%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_frame_from_axis__type_support.cpp.o[0m
+[65.544s] [ 75%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_pose_from_frame__type_support.cpp.o[0m
+[66.626s] [ 76%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_frame_from_pose__type_support.cpp.o[0m
+[66.635s] [ 77%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/approach_frame_from_frame__type_support.cpp.o[0m
+[67.704s] [ 78%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_frame_from_direction__type_support.cpp.o[0m
+[68.152s] [ 79%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/move_straight_to_frame__type_support.cpp.o[0m
+[68.833s] [ 79%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_frame_from_axis__type_support.cpp.o[0m
+[69.578s] [ 80%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/move_straight_to_pose__type_support.cpp.o[0m
+[69.993s] [ 81%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/approach_frame_from_frame__type_support.cpp.o[0m
+[71.055s] [ 81%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_moveit_motion/action/detail/dds_fastrtps/move_to_joint_angles__type_support.cpp.o[0m
+[71.078s] [ 82%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/move_straight_to_frame__type_support.cpp.o[0m
+[72.166s] [ 83%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/move_straight_to_pose__type_support.cpp.o[0m
+[72.700s] [ 84%] [32m[1mLinking CXX shared library libsimple_moveit_motion__rosidl_typesupport_fastrtps_cpp.so[0m
+[73.016s] [ 84%] Built target simple_moveit_motion__rosidl_typesupport_fastrtps_cpp
+[73.401s] [ 84%] [32mBuilding CXX object CMakeFiles/simple_moveit_motion__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_moveit_motion/action/detail/move_to_joint_angles__type_support.cpp.o[0m
+[74.543s] [ 85%] [32m[1mLinking CXX shared library libsimple_moveit_motion__rosidl_typesupport_introspection_cpp.so[0m
+[74.794s] [ 85%] Built target simple_moveit_motion__rosidl_typesupport_introspection_cpp
+[74.852s] [ 85%] [32mBuilding CXX object CMakeFiles/simple_motion.dir/src/simple_motion.cpp.o[0m
+[84.381s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kbool SimpleMotion::[01;32m[KcartesianPathFromTo[m[K(const geometry_msgs::msg::Pose&, const geometry_msgs::msg::Pose&)[m[K’:
+[84.382s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:279:52:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble moveit::planning_interface::MoveGroupInterface::[01;32m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose_<std::allocator<void> > >&, double, double, moveit_msgs::msg::RobotTrajectory&, bool, moveit_msgs::msg::MoveItErrorCodes*)[m[K’ is deprecated: Drop jump_threshold [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[84.382s]   279 |         [01;35m[Kmove_group_interface_->computeCartesianPath(waypoints, eef_step, jump_threshold, cartesian_plan.trajectory)[m[K;
+[84.382s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[84.382s] In file included from [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:27[m[K:
+[84.382s] [01m[K/opt/ros/jazzy/include/moveit_ros_planning_interface/moveit/move_group_interface/move_group_interface.hpp:765:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[84.382s]   765 |   [01;36m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose>& waypoints, double eef_step,
+[84.382s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[84.386s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kbool SimpleMotion::[01;32m[KcartesianPathTo[m[K(const geometry_msgs::msg::Pose&)[m[K’:
+[84.386s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:320:52:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble moveit::planning_interface::MoveGroupInterface::[01;32m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose_<std::allocator<void> > >&, double, double, moveit_msgs::msg::RobotTrajectory&, bool, moveit_msgs::msg::MoveItErrorCodes*)[m[K’ is deprecated: Drop jump_threshold [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[84.386s]   320 |         [01;35m[Kmove_group_interface_->computeCartesianPath(waypoints, eef_step, jump_threshold, cartesian_plan.trajectory)[m[K;
+[84.386s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[84.386s] [01m[K/opt/ros/jazzy/include/moveit_ros_planning_interface/moveit/move_group_interface/move_group_interface.hpp:765:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[84.386s]   765 |   [01;36m[KcomputeCartesianPath[m[K(const std::vector<geometry_msgs::msg::Pose>& waypoints, double eef_step,
+[84.386s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[84.398s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_pose[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromPose_Goal_<std::allocator<void> > >)[m[K’:
+[84.398s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:480:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.398s]   480 | handle_goal_pose_pose(      [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromPose::Goal>         goal)   {
+[84.399s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.399s] 
+[84.399s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:480:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.399s]   480 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromPose::Goal>         goal[m[K)   {
+[84.399s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.399s] 
+[84.399s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_dir[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromDirection_Goal_<std::allocator<void> > >)[m[K’:
+[84.399s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:484:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.399s]   484 | handle_goal_pose_dir(       [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromDirection::Goal>    goal)   {
+[84.399s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.400s] 
+[84.400s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:484:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.400s]   484 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromDirection::Goal>    goal[m[K)   {
+[84.400s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.400s] 
+[84.400s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_axis[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromAxis_Goal_<std::allocator<void> > >)[m[K’:
+[84.400s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:488:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.400s]   488 | handle_goal_pose_axis(      [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromAxis::Goal>         goal)   {
+[84.401s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.401s] 
+[84.401s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:488:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.401s]   488 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromAxis::Goal>         goal[m[K)   {
+[84.401s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.402s] 
+[84.402s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_pose_frame[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromFrame_Goal_<std::allocator<void> > >)[m[K’:
+[84.402s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:492:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.402s]   492 | handle_goal_pose_frame(     [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachPoseFromFrame::Goal>        goal)   {
+[84.402s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.402s] 
+[84.402s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:492:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.403s]   492 | [01;35m[Kle_moveit_motion::action::ApproachPoseFromFrame::Goal>        goal[m[K)   {
+[84.403s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.403s] 
+[84.403s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_pose[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromPose_Goal_<std::allocator<void> > >)[m[K’:
+[84.403s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:496:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.403s]   496 | handle_goal_frame_pose(     [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromPose::Goal>        goal)   {
+[84.403s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.403s] 
+[84.404s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:496:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.404s]   496 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromPose::Goal>        goal[m[K)   {
+[84.404s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.404s] 
+[84.404s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_dir[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromDirection_Goal_<std::allocator<void> > >)[m[K’:
+[84.404s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:500:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.405s]   500 | handle_goal_frame_dir(      [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromDirection::Goal>   goal)   {
+[84.405s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.405s] 
+[84.405s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:500:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.405s]   500 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromDirection::Goal>   goal[m[K)   {
+[84.405s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.405s] 
+[84.405s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_axis[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromAxis_Goal_<std::allocator<void> > >)[m[K’:
+[84.405s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:504:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.406s]   504 | handle_goal_frame_axis(     [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromAxis::Goal>        goal)   {
+[84.406s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.406s] 
+[84.406s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:504:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.406s]   504 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromAxis::Goal>        goal[m[K)   {
+[84.406s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.406s] 
+[84.406s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_frame_frame[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromFrame_Goal_<std::allocator<void> > >)[m[K’:
+[84.406s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:508:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.406s]   508 | handle_goal_frame_frame(    [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::ApproachFrameFromFrame::Goal>       goal)   {
+[84.406s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.406s] 
+[84.407s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:508:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.407s]   508 | [01;35m[Kle_moveit_motion::action::ApproachFrameFromFrame::Goal>       goal[m[K)   {
+[84.407s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.407s] 
+[84.407s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_straight_frame[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::MoveStraightToFrame_Goal_<std::allocator<void> > >)[m[K’:
+[84.407s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:512:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.407s]   512 | handle_goal_straight_frame( [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::MoveStraightToFrame::Goal>          goal)   {
+[84.407s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.407s] 
+[84.407s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:512:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.407s]   512 | [01;35m[Kle_moveit_motion::action::MoveStraightToFrame::Goal>          goal[m[K)   {
+[84.407s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.407s] 
+[84.407s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_straight_pose[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::MoveStraightToPose_Goal_<std::allocator<void> > >)[m[K’:
+[84.407s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:516:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.408s]   516 | handle_goal_straight_pose(  [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::MoveStraightToPose::Goal>           goal)   {
+[84.408s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.408s] 
+[84.408s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:516:191:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.408s]   516 | [01;35m[Kle_moveit_motion::action::MoveStraightToPose::Goal>           goal[m[K)   {
+[84.408s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.408s] 
+[84.408s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse SimpleMotion::[01;32m[Khandle_goal_joint_angle[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const simple_moveit_motion::action::MoveToJointAngles_Goal_<std::allocator<void> > >)[m[K’:
+[84.408s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:520:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.408s]   520 | e handle_goal_joint_angle(  [01;35m[Kconst rclcpp_action::GoalUUID & uuid[m[K,     std::shared_ptr<const simple_moveit_motion::action::MoveToJointAngles::Goal>                   goal)   {
+[84.408s]       |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.408s] 
+[84.409s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:520:196:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.409s]   520 | [01;35m[Kit_motion::action::MoveToJointAngles::Goal>                   goal[m[K)   {
+[84.409s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[84.409s] 
+[84.409s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromPose> >)[m[K’:
+[84.409s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:527:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.409s]   527 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromPose>>        goal_handle[m[K) {
+[84.409s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.409s] 
+[84.409s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromDirection> >)[m[K’:
+[84.409s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:531:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.409s]   531 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromDirection>>   goal_handle[m[K) {
+[84.409s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.409s] 
+[84.409s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromAxis> >)[m[K’:
+[84.410s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:535:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.410s]   535 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromAxis>>        goal_handle[m[K) {
+[84.410s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.410s] 
+[84.410s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_pose_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromFrame> >)[m[K’:
+[84.410s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:539:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.410s]   539 | [01;35m[Ksimple_moveit_motion::action::ApproachPoseFromFrame>>       goal_handle[m[K) {
+[84.410s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.410s] 
+[84.410s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromPose> >)[m[K’:
+[84.410s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:543:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.411s]   543 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromPose>>       goal_handle[m[K) {
+[84.411s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.411s] 
+[84.411s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromDirection> >)[m[K’:
+[84.411s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:547:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.411s]   547 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromDirection>>  goal_handle[m[K) {
+[84.411s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.412s] 
+[84.412s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromAxis> >)[m[K’:
+[84.412s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:551:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.412s]   551 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromAxis>>       goal_handle[m[K) {
+[84.412s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.412s] 
+[84.413s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_frame_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromFrame> >)[m[K’:
+[84.413s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:555:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.413s]   555 | [01;35m[Ksimple_moveit_motion::action::ApproachFrameFromFrame>>      goal_handle[m[K) {
+[84.413s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.413s] 
+[84.413s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_straight_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToFrame> >)[m[K’:
+[84.413s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:559:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.413s]   559 | [01;35m[Ksimple_moveit_motion::action::MoveStraightToFrame>>         goal_handle[m[K) {
+[84.413s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.414s] 
+[84.414s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_straight_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToPose> >)[m[K’:
+[84.414s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:563:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.414s]   563 | [01;35m[Ksimple_moveit_motion::action::MoveStraightToPose>>          goal_handle[m[K) {
+[84.414s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.414s] 
+[84.414s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse SimpleMotion::[01;32m[Khandle_cancel_joint_angles[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveToJointAngles> >)[m[K’:
+[84.414s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:567:179:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[84.414s]   567 | [01;35m[Ksimple_moveit_motion::action::MoveToJointAngles>>           goal_handle[m[K) {
+[84.414s]       | [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[84.414s] 
+[84.421s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromPose> >)[m[K’:
+[84.421s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:579:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.421s]   579 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.422s]       |              [01;35m[K^~~~~~~~[m[K
+[84.429s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromDirection> >)[m[K’:
+[84.429s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:589:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.429s]   589 |         auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.429s]       |                [01;35m[K^~~~~~~~[m[K
+[84.435s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromAxis> >)[m[K’:
+[84.436s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:606:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.436s]   606 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.436s]       |              [01;35m[K^~~~~~~~[m[K
+[84.442s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_pose_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachPoseFromFrame> >)[m[K’:
+[84.442s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:624:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.442s]   624 |         auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.442s]       |                [01;35m[K^~~~~~~~[m[K
+[84.447s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromPose> >)[m[K’:
+[84.448s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:635:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.448s]   635 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.448s]       |              [01;35m[K^~~~~~~~[m[K
+[84.454s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_dir[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromDirection> >)[m[K’:
+[84.454s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:646:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.454s]   646 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.454s]       |              [01;35m[K^~~~~~~~[m[K
+[84.461s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_axis[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromAxis> >)[m[K’:
+[84.461s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:664:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.461s]   664 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.461s]       |              [01;35m[K^~~~~~~~[m[K
+[84.469s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_frame_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::ApproachFrameFromFrame> >)[m[K’:
+[84.469s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:682:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.469s]   682 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.469s]       |              [01;35m[K^~~~~~~~[m[K
+[84.476s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_straight_frame[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToFrame> >)[m[K’:
+[84.476s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:694:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.476s]   694 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.476s]       |              [01;35m[K^~~~~~~~[m[K
+[84.484s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_straight_pose[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveStraightToPose> >)[m[K’:
+[84.484s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:706:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.484s]   706 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.484s]       |              [01;35m[K^~~~~~~~[m[K
+[84.489s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:[m[K In member function ‘[01m[Kvoid SimpleMotion::[01;32m[Khandle_accepted_joint_angles[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<simple_moveit_motion::action::MoveToJointAngles> >)[m[K’:
+[84.489s] [01m[K/home/wagn/checkout/selbstlernen/colcon_ws/src/rmp_control/simple_moveit_motion/src/simple_motion.cpp:718:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprogress[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[84.489s]   718 |       auto & [01;35m[Kprogress[m[K = feedback->progress;
+[84.489s]       |              [01;35m[K^~~~~~~~[m[K
+[99.316s] [ 86%] [32m[1mLinking CXX executable simple_motion[0m
+[101.196s] [ 86%] Built target simple_motion
+[101.253s] [ 86%] Built target simple_moveit_motion
+[101.306s] [ 86%] [34m[1mGenerating Python code for ROS interfaces[0m
+[108.409s] [ 86%] Built target simple_moveit_motion__py
+[108.460s] [ 87%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_pose_from_pose_s.c.o[0m
+[108.461s] [ 88%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_pose_from_direction_s.c.o[0m
+[108.921s] [ 88%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_pose_from_axis_s.c.o[0m
+[108.939s] [ 89%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_pose_from_frame_s.c.o[0m
+[109.253s] [ 90%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_frame_from_pose_s.c.o[0m
+[109.265s] [ 91%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_frame_from_direction_s.c.o[0m
+[109.595s] [ 91%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_frame_from_axis_s.c.o[0m
+[109.638s] [ 92%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_approach_frame_from_frame_s.c.o[0m
+[109.922s] [ 93%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_move_straight_to_frame_s.c.o[0m
+[109.992s] [ 94%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_move_straight_to_pose_s.c.o[0m
+[110.255s] [ 94%] [32mBuilding C object CMakeFiles/simple_moveit_motion__rosidl_generator_py.dir/rosidl_generator_py/simple_moveit_motion/action/_move_to_joint_angles_s.c.o[0m
+[110.605s] [ 95%] [32m[1mLinking C shared library libsimple_moveit_motion__rosidl_generator_py.so[0m
+[110.722s] [ 95%] Built target simple_moveit_motion__rosidl_generator_py
+[110.768s] [ 95%] [32mBuilding C object CMakeFiles/simple_moveit_motion_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/simple_moveit_motion/_simple_moveit_motion_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[110.772s] [ 96%] [32mBuilding C object CMakeFiles/simple_moveit_motion_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/simple_moveit_motion/_simple_moveit_motion_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[111.386s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_introspection_c.so[0m
+[111.418s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_fastrtps_c.so[0m
+[111.468s] [ 98%] Built target simple_moveit_motion_s__rosidl_typesupport_introspection_c
+[111.515s] [ 98%] Built target simple_moveit_motion_s__rosidl_typesupport_fastrtps_c
+[111.528s] [ 99%] [32mBuilding C object CMakeFiles/simple_moveit_motion_s__rosidl_typesupport_c.dir/rosidl_generator_py/simple_moveit_motion/_simple_moveit_motion_s.ep.rosidl_typesupport_c.c.o[0m
+[112.125s] [100%] [32m[1mLinking C shared module rosidl_generator_py/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_c.so[0m
+[112.203s] [100%] Built target simple_moveit_motion_s__rosidl_typesupport_c
+[112.233s] Invoked command in '/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wagn/checkout/topic/colcon_ws/install/status_publisher:/home/wagn/checkout/topic/colcon_ws/install/demo_python_service:/home/wagn/checkout/topic/colcon_ws/install/demo_python_topic:/home/wagn/checkout/Robot_Präsentation/colcon_ws/install/demo_robot_stop:/home/wagn/ros2_workspace/install/rox_navigation:/home/wagn/dev_ws/install/learning_urdf:/home/wagn/dev_ws/install/learning_topic:/home/wagn/dev_ws/install/learning_tf:/home/wagn/dev_ws/install/learning_service:/home/wagn/dev_ws/install/learning_qos:/home/wagn/dev_ws/install/learning_pkg_python:/home/wagn/dev_ws/install/learning_parameter:/home/wagn/dev_ws/install/learning_node:/home/wagn/dev_ws/install/learning_launch:/home/wagn/dev_ws/install/learning_action:/home/wagn/dev_ws/install/learning_gazebo_harmonic:/home/wagn/dev_ws/install/learning_gazebo:/home/wagn/dev_ws/install/learning_cv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com ROB_FOLDERS_EMPTY_PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion -- -j2 -l2
+[112.234s] Invoking command in '/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wagn/checkout/topic/colcon_ws/install/status_publisher:/home/wagn/checkout/topic/colcon_ws/install/demo_python_service:/home/wagn/checkout/topic/colcon_ws/install/demo_python_topic:/home/wagn/checkout/Robot_Präsentation/colcon_ws/install/demo_robot_stop:/home/wagn/ros2_workspace/install/rox_navigation:/home/wagn/dev_ws/install/learning_urdf:/home/wagn/dev_ws/install/learning_topic:/home/wagn/dev_ws/install/learning_tf:/home/wagn/dev_ws/install/learning_service:/home/wagn/dev_ws/install/learning_qos:/home/wagn/dev_ws/install/learning_pkg_python:/home/wagn/dev_ws/install/learning_parameter:/home/wagn/dev_ws/install/learning_node:/home/wagn/dev_ws/install/learning_launch:/home/wagn/dev_ws/install/learning_action:/home/wagn/dev_ws/install/learning_gazebo_harmonic:/home/wagn/dev_ws/install/learning_gazebo:/home/wagn/dev_ws/install/learning_cv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com ROB_FOLDERS_EMPTY_PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion
+[112.252s] -- Install configuration: ""
+[112.253s] -- Execute custom install script
+[112.255s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/ament_index/resource_index/rosidl_interfaces/simple_moveit_motion
+[112.278s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromPose.json
+[112.298s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromDirection.json
+[112.319s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromAxis.json
+[112.338s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromFrame.json
+[112.360s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromPose.json
+[112.380s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromDirection.json
+[112.402s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromAxis.json
+[112.425s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromFrame.json
+[112.450s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveStraightToFrame.json
+[112.471s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveStraightToPose.json
+[112.492s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveToJointAngles.json
+[112.512s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_axis.h
+[112.535s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_direction.h
+[112.558s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_frame.h
+[112.578s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_pose.h
+[112.602s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_axis.h
+[112.623s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_direction.h
+[112.645s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_frame.h
+[112.668s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_pose.h
+[112.690s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__functions.h
+[112.712s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__struct.h
+[112.735s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__type_support.h
+[112.759s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__functions.h
+[112.778s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__struct.h
+[112.801s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__type_support.h
+[112.825s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__functions.h
+[112.846s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__struct.h
+[112.868s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__type_support.h
+[112.889s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__functions.h
+[112.907s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__struct.h
+[112.928s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__type_support.h
+[112.948s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__functions.h
+[112.971s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__struct.h
+[112.993s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__type_support.h
+[113.011s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__functions.h
+[113.032s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__struct.h
+[113.054s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__type_support.h
+[113.075s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__functions.h
+[113.098s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__struct.h
+[113.118s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__type_support.h
+[113.140s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__functions.h
+[113.162s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__struct.h
+[113.182s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__type_support.h
+[113.203s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__functions.h
+[113.228s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__struct.h
+[113.251s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__type_support.h
+[113.270s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__functions.h
+[113.293s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__struct.h
+[113.313s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__type_support.h
+[113.335s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__functions.h
+[113.354s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__struct.h
+[113.377s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__type_support.h
+[113.400s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/move_straight_to_frame.h
+[113.420s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/move_straight_to_pose.h
+[113.447s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/move_to_joint_angles.h
+[113.469s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/msg/rosidl_generator_c__visibility_control.h
+[113.490s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/library_path.sh
+[113.514s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/library_path.dsv
+[113.539s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__rosidl_typesupport_fastrtps_c.h
+[113.562s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__rosidl_typesupport_fastrtps_c.h
+[113.581s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__rosidl_typesupport_fastrtps_c.h
+[113.604s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__rosidl_typesupport_fastrtps_c.h
+[113.630s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__rosidl_typesupport_fastrtps_c.h
+[113.651s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__rosidl_typesupport_fastrtps_c.h
+[113.671s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__rosidl_typesupport_fastrtps_c.h
+[113.694s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__rosidl_typesupport_fastrtps_c.h
+[113.715s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__rosidl_typesupport_fastrtps_c.h
+[113.739s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__rosidl_typesupport_fastrtps_c.h
+[113.758s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__rosidl_typesupport_fastrtps_c.h
+[113.779s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[113.800s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__rosidl_typesupport_introspection_c.h
+[113.823s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__rosidl_typesupport_introspection_c.h
+[113.846s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__rosidl_typesupport_introspection_c.h
+[113.866s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__rosidl_typesupport_introspection_c.h
+[113.887s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__rosidl_typesupport_introspection_c.h
+[113.908s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__rosidl_typesupport_introspection_c.h
+[113.936s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__rosidl_typesupport_introspection_c.h
+[113.953s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__rosidl_typesupport_introspection_c.h
+[113.972s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__rosidl_typesupport_introspection_c.h
+[113.995s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__rosidl_typesupport_introspection_c.h
+[114.018s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__rosidl_typesupport_introspection_c.h
+[114.039s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[114.061s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_axis.hpp
+[114.080s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_direction.hpp
+[114.105s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_frame.hpp
+[114.127s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_frame_from_pose.hpp
+[114.146s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_axis.hpp
+[114.167s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_direction.hpp
+[114.186s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_frame.hpp
+[114.209s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/approach_pose_from_pose.hpp
+[114.233s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__builder.hpp
+[114.252s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__struct.hpp
+[114.272s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__traits.hpp
+[114.292s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__type_support.hpp
+[114.314s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__builder.hpp
+[114.344s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__struct.hpp
+[114.366s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__traits.hpp
+[114.399s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__type_support.hpp
+[114.424s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__builder.hpp
+[114.450s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__struct.hpp
+[114.472s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__traits.hpp
+[114.496s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__type_support.hpp
+[114.518s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__builder.hpp
+[114.543s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__struct.hpp
+[114.564s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__traits.hpp
+[114.587s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__type_support.hpp
+[114.608s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__builder.hpp
+[114.631s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__struct.hpp
+[114.654s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__traits.hpp
+[114.675s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__type_support.hpp
+[114.696s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__builder.hpp
+[114.717s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__struct.hpp
+[114.740s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__traits.hpp
+[114.767s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__type_support.hpp
+[114.788s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__builder.hpp
+[114.811s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__struct.hpp
+[114.832s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__traits.hpp
+[114.852s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__type_support.hpp
+[114.874s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__builder.hpp
+[114.893s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__struct.hpp
+[114.914s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__traits.hpp
+[114.935s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__type_support.hpp
+[114.954s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__builder.hpp
+[114.976s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__struct.hpp
+[114.999s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__traits.hpp
+[115.017s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__type_support.hpp
+[115.037s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__builder.hpp
+[115.062s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__struct.hpp
+[115.083s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__traits.hpp
+[115.103s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__type_support.hpp
+[115.122s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__builder.hpp
+[115.145s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__struct.hpp
+[115.163s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__traits.hpp
+[115.186s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__type_support.hpp
+[115.208s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/move_straight_to_frame.hpp
+[115.229s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/move_straight_to_pose.hpp
+[115.254s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/move_to_joint_angles.hpp
+[115.277s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/msg/rosidl_generator_cpp__visibility_control.hpp
+[115.300s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__rosidl_typesupport_fastrtps_cpp.hpp
+[115.320s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__rosidl_typesupport_fastrtps_cpp.hpp
+[115.347s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__rosidl_typesupport_fastrtps_cpp.hpp
+[115.368s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[115.388s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__rosidl_typesupport_fastrtps_cpp.hpp
+[115.409s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__rosidl_typesupport_fastrtps_cpp.hpp
+[115.431s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__rosidl_typesupport_fastrtps_cpp.hpp
+[115.454s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[115.475s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__rosidl_typesupport_fastrtps_cpp.hpp
+[115.497s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[115.521s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[115.545s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[115.566s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_axis__rosidl_typesupport_introspection_cpp.hpp
+[115.589s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_direction__rosidl_typesupport_introspection_cpp.hpp
+[115.612s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_frame__rosidl_typesupport_introspection_cpp.hpp
+[115.633s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_frame_from_pose__rosidl_typesupport_introspection_cpp.hpp
+[115.654s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_axis__rosidl_typesupport_introspection_cpp.hpp
+[115.675s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_direction__rosidl_typesupport_introspection_cpp.hpp
+[115.697s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_frame__rosidl_typesupport_introspection_cpp.hpp
+[115.718s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/approach_pose_from_pose__rosidl_typesupport_introspection_cpp.hpp
+[115.738s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_frame__rosidl_typesupport_introspection_cpp.hpp
+[115.760s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_straight_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[115.783s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/include/simple_moveit_motion/simple_moveit_motion/action/detail/move_to_joint_angles__rosidl_typesupport_introspection_cpp.hpp
+[115.808s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/pythonpath.sh
+[115.830s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/pythonpath.dsv
+[115.855s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion-0.0.0-py3.12.egg-info/PKG-INFO
+[115.877s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion-0.0.0-py3.12.egg-info/SOURCES.txt
+[115.900s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion-0.0.0-py3.12.egg-info/dependency_links.txt
+[115.926s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion-0.0.0-py3.12.egg-info/top_level.txt
+[115.952s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/__init__.py
+[115.975s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/_simple_moveit_motion_s.ep.rosidl_typesupport_c.c
+[115.996s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/_simple_moveit_motion_s.ep.rosidl_typesupport_fastrtps_c.c
+[116.019s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/_simple_moveit_motion_s.ep.rosidl_typesupport_introspection_c.c
+[116.040s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/__init__.py
+[116.063s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_axis.py
+[116.086s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_axis_s.c
+[116.109s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_direction.py
+[116.131s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_direction_s.c
+[116.155s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_frame.py
+[116.177s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_frame_s.c
+[116.196s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_pose.py
+[116.218s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_pose_s.c
+[116.240s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_axis.py
+[116.264s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_axis_s.c
+[116.287s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_direction.py
+[116.309s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_direction_s.c
+[116.332s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_frame.py
+[116.356s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_frame_s.c
+[116.378s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_pose.py
+[116.399s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_pose_s.c
+[116.421s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_straight_to_frame.py
+[116.444s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_straight_to_frame_s.c
+[116.467s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_straight_to_pose.py
+[116.489s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_straight_to_pose_s.c
+[116.510s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_to_joint_angles.py
+[116.533s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_to_joint_angles_s.c
+[116.559s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_c.so
+[116.581s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_fastrtps_c.so
+[116.605s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_introspection_c.so
+[116.631s] -- Up-to-date symlink: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_fastrtps_c.so
+[116.631s] -- Up-to-date symlink: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_introspection_c.so
+[116.631s] -- Up-to-date symlink: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/simple_moveit_motion_s__rosidl_typesupport_c.so
+[116.632s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromPose.idl
+[116.655s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromDirection.idl
+[116.681s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromAxis.idl
+[116.706s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromFrame.idl
+[116.730s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromPose.idl
+[116.751s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromDirection.idl
+[116.775s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromAxis.idl
+[116.797s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromFrame.idl
+[116.821s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveStraightToFrame.idl
+[116.844s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveStraightToPose.idl
+[116.867s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveToJointAngles.idl
+[116.890s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromPose.action
+[116.914s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromDirection.action
+[116.936s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromAxis.action
+[116.960s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachPoseFromFrame.action
+[116.984s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromPose.action
+[117.005s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromDirection.action
+[117.028s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromAxis.action
+[117.051s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/ApproachFrameFromFrame.action
+[117.076s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveStraightToFrame.action
+[117.098s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveStraightToPose.action
+[117.122s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/action/MoveToJointAngles.action
+[117.144s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/simple_moveit_motion/simple_motion
+[117.169s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion//launch/launch_smm.py
+[117.191s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/ament_index/resource_index/package_run_dependencies/simple_moveit_motion
+[117.214s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/ament_index/resource_index/parent_prefix_path/simple_moveit_motion
+[117.234s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/ament_prefix_path.sh
+[117.258s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/ament_prefix_path.dsv
+[117.281s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/path.sh
+[117.300s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/environment/path.dsv
+[117.320s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/local_setup.bash
+[117.337s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/local_setup.sh
+[117.361s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/local_setup.zsh
+[117.381s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/local_setup.dsv
+[117.401s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/package.dsv
+[117.420s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/ament_index/resource_index/packages/simple_moveit_motion
+[117.444s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/rosidl_cmake-extras.cmake
+[117.466s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/ament_cmake_export_dependencies-extras.cmake
+[117.488s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/ament_cmake_export_include_directories-extras.cmake
+[117.510s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/ament_cmake_export_libraries-extras.cmake
+[117.531s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/ament_cmake_export_targets-extras.cmake
+[117.553s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[117.573s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[117.595s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motionConfig.cmake
+[117.617s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motionConfig-version.cmake
+[117.637s] -- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/package.xml
+[117.657s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_generator_c.so
+[117.660s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_generator_c.so" to ""
+[117.660s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_fastrtps_c.so
+[117.663s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_fastrtps_c.so" to ""
+[117.663s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_introspection_c.so
+[117.665s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_introspection_c.so" to ""
+[117.665s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_c.so
+[117.666s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_c.so" to ""
+[117.666s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_fastrtps_cpp.so
+[117.671s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_fastrtps_cpp.so" to ""
+[117.673s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_introspection_cpp.so
+[117.675s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_introspection_cpp.so" to ""
+[117.676s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_cpp.so
+[117.679s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_typesupport_cpp.so" to ""
+[117.911s] Listing '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion'...
+[117.911s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/__init__.py'...
+[117.911s] Listing '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action'...
+[117.911s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/__init__.py'...
+[117.911s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_axis.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_direction.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_frame.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_frame_from_pose.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_axis.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_direction.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_frame.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_approach_pose_from_pose.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_straight_to_frame.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_straight_to_pose.py'...
+[117.912s] Compiling '/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/python3.12/site-packages/simple_moveit_motion/action/_move_to_joint_angles.py'...
+[117.921s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_generator_py.so
+[117.921s] -- Set non-toolchain portion of runtime path of "/home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/lib/libsimple_moveit_motion__rosidl_generator_py.so" to ""
+[117.921s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_generator_cExport.cmake
+[117.922s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_generator_cExport-noconfig.cmake
+[117.922s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_typesupport_fastrtps_cExport.cmake
+[117.923s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[117.924s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_introspection_cExport.cmake
+[117.924s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[117.926s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_cExport.cmake
+[117.926s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_cExport-noconfig.cmake
+[117.926s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_generator_cppExport.cmake
+[117.926s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_typesupport_fastrtps_cppExport.cmake
+[117.927s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[117.927s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_introspection_cppExport.cmake
+[117.928s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[117.928s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_cppExport.cmake
+[117.929s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/simple_moveit_motion__rosidl_typesupport_cppExport-noconfig.cmake
+[117.929s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_generator_pyExport.cmake
+[117.930s] -- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/simple_moveit_motion/share/simple_moveit_motion/cmake/export_simple_moveit_motion__rosidl_generator_pyExport-noconfig.cmake
+[117.935s] Invoked command in '/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wagn/checkout/topic/colcon_ws/install/status_publisher:/home/wagn/checkout/topic/colcon_ws/install/demo_python_service:/home/wagn/checkout/topic/colcon_ws/install/demo_python_topic:/home/wagn/checkout/Robot_Präsentation/colcon_ws/install/demo_robot_stop:/home/wagn/ros2_workspace/install/rox_navigation:/home/wagn/dev_ws/install/learning_urdf:/home/wagn/dev_ws/install/learning_topic:/home/wagn/dev_ws/install/learning_tf:/home/wagn/dev_ws/install/learning_service:/home/wagn/dev_ws/install/learning_qos:/home/wagn/dev_ws/install/learning_pkg_python:/home/wagn/dev_ws/install/learning_parameter:/home/wagn/dev_ws/install/learning_node:/home/wagn/dev_ws/install/learning_launch:/home/wagn/dev_ws/install/learning_action:/home/wagn/dev_ws/install/learning_gazebo_harmonic:/home/wagn/dev_ws/install/learning_gazebo:/home/wagn/dev_ws/install/learning_cv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com ROB_FOLDERS_EMPTY_PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion

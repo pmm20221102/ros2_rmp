@@ -1,0 +1,1 @@
+/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion/ament_cmake_core/simple_moveit_motionConfig.cmake

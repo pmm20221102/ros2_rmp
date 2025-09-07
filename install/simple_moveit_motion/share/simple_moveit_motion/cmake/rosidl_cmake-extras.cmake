@@ -1,0 +1,1 @@
+/home/wagn/checkout/selbstlernen/colcon_ws/build/simple_moveit_motion/rosidl_cmake/rosidl_cmake-extras.cmake

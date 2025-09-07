@@ -1,0 +1,53 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+-- Found control_msgs: 5.4.1 (/opt/ros/jazzy/share/control_msgs/cmake)
+-- Configuring done (5.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/wagn/checkout/selbstlernen/colcon_ws/build/rmp_vacuum_launch
+[ 25%] [32mBuilding CXX object CMakeFiles/outer_vacuum_service_server.dir/src/outer_vacuum_service_server.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/inner_vacuum_service_server.dir/src/inner_vacuum_service_server.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable outer_vacuum_service_server[0m
+[100%] [32m[1mLinking CXX executable inner_vacuum_service_server[0m
+[100%] Built target inner_vacuum_service_server
+[100%] Built target outer_vacuum_service_server
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/lib/rmp_vacuum_launch/inner_vacuum_service_server
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/lib/rmp_vacuum_launch/outer_vacuum_service_server
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/ament_index/resource_index/package_run_dependencies/rmp_vacuum_launch
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/ament_index/resource_index/parent_prefix_path/rmp_vacuum_launch
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/environment/ament_prefix_path.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/environment/ament_prefix_path.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/environment/path.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/environment/path.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/local_setup.bash
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/local_setup.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/local_setup.zsh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/local_setup.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/package.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/ament_index/resource_index/packages/rmp_vacuum_launch
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/cmake/rmp_vacuum_launchConfig.cmake
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/cmake/rmp_vacuum_launchConfig-version.cmake
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_vacuum_launch/share/rmp_vacuum_launch/package.xml

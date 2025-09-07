@@ -1,0 +1,43 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (5.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/wagn/checkout/selbstlernen/colcon_ws/build/weiss_ieg_plus_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/urdf/weiss_ieg_plus_260_80.urdf.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/ament_index/resource_index/package_run_dependencies/weiss_ieg_plus_description
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/ament_index/resource_index/parent_prefix_path/weiss_ieg_plus_description
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/environment/path.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/environment/path.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/local_setup.bash
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/local_setup.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/local_setup.zsh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/local_setup.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/package.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/ament_index/resource_index/packages/weiss_ieg_plus_description
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/cmake/weiss_ieg_plus_descriptionConfig.cmake
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/cmake/weiss_ieg_plus_descriptionConfig-version.cmake
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/package.xml
+-- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/meshes
+-- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/meshes/IEG_jaw1_collision.stl
+-- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/meshes/IEG_jaw1.stl
+-- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/meshes/IEG_jaw2_collision.stl
+-- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/meshes/IEG_PLUS_260-080.stl
+-- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/meshes/IEG_PLUS_260-080_collision.stl
+-- Installing: /home/wagn/checkout/selbstlernen/colcon_ws/install/weiss_ieg_plus_description/share/weiss_ieg_plus_description/meshes/IEG_jaw2.stl

@@ -1,0 +1,1 @@
+/home/wagn/checkout/selbstlernen/colcon_ws/build/weiss_ieg_plus_description/ament_cmake_core/weiss_ieg_plus_descriptionConfig-version.cmake

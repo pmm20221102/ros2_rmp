@@ -1,0 +1,1 @@
+/home/wagn/checkout/selbstlernen/colcon_ws/build/rmp_startup/ament_cmake_core/rmp_startupConfig-version.cmake

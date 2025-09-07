@@ -1,0 +1,1 @@
+/home/wagn/checkout/selbstlernen/colcon_ws/build/rmp_ethercat/ament_cmake_core/rmp_ethercatConfig.cmake

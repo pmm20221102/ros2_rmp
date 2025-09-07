@@ -1,0 +1,197 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (2.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/wagn/checkout/selbstlernen/colcon_ws/build/rmp_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/blender/export_description.py
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/blender/rmp.blend
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/blender/rmp.blend1
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/etc/test_visualization.rviz
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/launch/test_description.launch.py
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/IEG_PLUS_260-080.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/IEG_PLUS_260-080_collision.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/camera_holder.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.006.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.007.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Circle.008.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Cube.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Cube.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Cube.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Cube.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.006.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.007.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.008.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.009.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Plane.010.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale_feet.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale_feet.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Scale_feet.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Table.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Table2.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Toolchanger_1_aruco.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Toolchanger_1_geometry.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Toolchanger_2_aruco.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Toolchanger_2_geometry.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Toolchanger_3_geometry.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/Toolchanger_mount.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/cup_closed.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/cup_closed.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/cup_holder.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/cup_open.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/hock-to-rack_mount.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/hock-to-rack_mount.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/hock-to-rack_mount.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/hock-to-rack_mount.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/hock-to-rack_mount.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/id_04.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/lid.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/pen_foil_holder.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/scale_base.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/scale_id_00.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/scale_metalhook_fzi.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/scale_metalhook_fzi.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/scale_metalhook_fzi.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/scale_metalhook_fzi.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/scale_metalhook_fzi.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.006.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.007.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_body.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/sonication_bath_lid.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/_generated/vacuum_plate.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/toolchanger_flange.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/collision/toolchanger_tool.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.006.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.007.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Circle.008.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Cube.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Cube.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Cube.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Cube.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.006.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.007.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.008.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.009.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Plane.010.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale_feet.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale_feet.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Scale_feet.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Table.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Table2.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Toolchanger_1_aruco.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Toolchanger_1_geometry.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Toolchanger_2_aruco.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Toolchanger_2_geometry.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Toolchanger_3_geometry.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/Toolchanger_mount.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/cup_closed.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/cup_closed.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/cup_holder.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/cup_open.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/hock-to-rack_mount.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/hock-to-rack_mount.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/hock-to-rack_mount.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/hock-to-rack_mount.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/hock-to-rack_mount.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/id_04.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/lid.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/pen_foil_holder.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/scale_base.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/scale_id_00.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/scale_metalhook_fzi.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/scale_metalhook_fzi.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/scale_metalhook_fzi.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/scale_metalhook_fzi.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/scale_metalhook_fzi.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.001.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.002.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.003.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.004.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.005.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.006.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.007.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_body.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/sonication_bath_lid.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/_generated/vacuum_plate.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/toolchanger_flange.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/meshes/visual/toolchanger_tool.stl
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/environment.urdf.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/environment_standalone.urdf.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/extracted_kinematics.yaml
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/rmp_demonstrator.srdf
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/rmp_demonstrator.urdf.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/rmp_demonstrator_macro.urdf.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/rox_macro.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/rox_ur_arm.urdf.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/urdf/toolchanger.urdf.xacro
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/ament_index/resource_index/package_run_dependencies/rmp_description
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/ament_index/resource_index/parent_prefix_path/rmp_description
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/environment/path.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/environment/path.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/local_setup.bash
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/local_setup.sh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/local_setup.zsh
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/local_setup.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/package.dsv
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/ament_index/resource_index/packages/rmp_description
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/cmake/rmp_descriptionConfig.cmake
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/cmake/rmp_descriptionConfig-version.cmake
+-- Symlinking: /home/wagn/checkout/selbstlernen/colcon_ws/install/rmp_description/share/rmp_description/package.xml

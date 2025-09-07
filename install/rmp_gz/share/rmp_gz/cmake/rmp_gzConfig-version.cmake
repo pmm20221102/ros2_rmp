@@ -1,0 +1,1 @@
+/home/wagn/checkout/selbstlernen/colcon_ws/build/rmp_gz/ament_cmake_core/rmp_gzConfig-version.cmake
